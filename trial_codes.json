@@ -1,6 +1,13 @@
 {
   "codes": [
     {
+      "code": "SY1221-FWE3",
+      "duration_min": 60,
+      "expire_at": 1829348314630,
+      "created_at": 1797812314630,
+      "active": true
+    },
+    {
       "code": "SY1217-Y6KP",
       "duration_min": 1440,
       "expire_at": 1798127999999,
