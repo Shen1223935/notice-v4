@@ -1,1 +1,18 @@
-{"codes":[{"code":"SY1217-Y6KP","duration_min":1440,"expire_at":1798127999999,"created_at":1797518492366,"active":true},{"code":"SY1214-VK8V","duration_min":1440,"expire_at":1797868799999,"created_at":1797254738993,"active":true}]}
+{
+  "codes": [
+    {
+      "code": "SY1217-Y6KP",
+      "duration_min": 1440,
+      "expire_at": 1798127999999,
+      "created_at": 1797518492366,
+      "active": true
+    },
+    {
+      "code": "SY1214-VK8V",
+      "duration_min": 1440,
+      "expire_at": 1797868799999,
+      "created_at": 1797254738993,
+      "active": true
+    }
+  ]
+}
